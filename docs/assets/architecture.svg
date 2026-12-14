@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="560" viewBox="0 0 1240 560" role="img">
+<title>How Awesome Persian AI stays verified</title>
+<rect width="1240" height="560" fill="#0B2E35"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F2B705"/></marker></defs>
+<text x="64" y="70" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#F2B705" text-anchor="start" letter-spacing="4">HOW THIS LIST STAYS HONEST</text>
+<text x="64" y="122" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="800" fill="#F6EEDD" text-anchor="start">Curation is a loop, not a snapshot</text>
+<rect x="64" y="180" width="248" height="190" rx="18" fill="#103A43" stroke="#F2B705" stroke-width="2"/>
+<circle cx="98" cy="222" r="13" fill="#F2B705"/>
+<text x="92" y="272" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#F2B705" text-anchor="start" letter-spacing="2">1 · DISCOVER</text>
+<text x="92" y="306" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#F6EEDD" text-anchor="start">GitHub · Hugging Face</text>
+<text x="92" y="336" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" font-weight="400" fill="#9DB8B4" text-anchor="start">papers, datasets, speech,</text>
+<text x="92" y="360" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" font-weight="400" fill="#9DB8B4" text-anchor="start">OCR, communities</text>
+<line x1="320" y1="275.0" x2="352" y2="275.0" stroke="#F2B705" stroke-width="3" marker-end="url(#a)"/>
+<rect x="360" y="180" width="248" height="190" rx="18" fill="#103A43" stroke="#E4572E" stroke-width="2"/>
+<circle cx="394" cy="222" r="13" fill="#E4572E"/>
+<text x="388" y="272" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#E4572E" text-anchor="start" letter-spacing="2">2 · VERIFY LIVE</text>
+<text x="388" y="306" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#F6EEDD" text-anchor="start">API + HTTP checks</text>
+<text x="388" y="336" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" font-weight="400" fill="#9DB8B4" text-anchor="start">stars / downloads are</text>
+<text x="388" y="360" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" font-weight="400" fill="#9DB8B4" text-anchor="start">dated snapshots</text>
+<line x1="616" y1="275.0" x2="648" y2="275.0" stroke="#F2B705" stroke-width="3" marker-end="url(#a)"/>
+<rect x="656" y="180" width="248" height="190" rx="18" fill="#103A43" stroke="#2EC4B6" stroke-width="2"/>
+<circle cx="690" cy="222" r="13" fill="#2EC4B6"/>
+<text x="684" y="272" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#2EC4B6" text-anchor="start" letter-spacing="2">3 · CURATE</text>
+<text x="684" y="306" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#F6EEDD" text-anchor="start">9 sections · 125 entries</text>
+<text x="684" y="336" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" font-weight="400" fill="#9DB8B4" text-anchor="start">dead links dropped,</text>
+<text x="684" y="360" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" font-weight="400" fill="#9DB8B4" text-anchor="start">not listed</text>
+<line x1="912" y1="275.0" x2="944" y2="275.0" stroke="#F2B705" stroke-width="3" marker-end="url(#a)"/>
+<rect x="952" y="180" width="248" height="190" rx="18" fill="#103A43" stroke="#F6EEDD" stroke-width="2"/>
+<circle cx="986" cy="222" r="13" fill="#F6EEDD"/>
+<text x="980" y="272" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#F6EEDD" text-anchor="start" letter-spacing="2">4 · RE-CHECK</text>
+<text x="980" y="306" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#F6EEDD" text-anchor="start">weekly link-check CI</text>
+<text x="980" y="336" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" font-weight="400" fill="#9DB8B4" text-anchor="start">a dead link gets fixed</text>
+<text x="980" y="360" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" font-weight="400" fill="#9DB8B4" text-anchor="start">or removed</text>
+<path d="M 1076 376 V 452 H 484 V 384" fill="none" stroke="#F2B705" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#a)"/>
+<text x="620" y="486" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#9DB8B4" text-anchor="middle">weekly CI feeds failures back into verification</text>
+<text x="64" y="530" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#9DB8B4" text-anchor="start">AtillAI&#x27;s own projects are quarantined in the labelled final section — everything above it is community work.</text>
+</svg>
