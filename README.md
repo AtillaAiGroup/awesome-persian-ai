@@ -6,6 +6,12 @@
 
 Maintained by [AtillAI](https://atillai.ir) (Tabriz, Iran). Our own projects are quarantined in the clearly-labelled [By AtillAI](#by-atillai-آتیلا) section at the end; everything above it is community work we use and recommend. Contributions welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
+![125 verified entries by category](docs/assets/results.svg)
+
+![How this list stays honest: discover, verify live, curate, weekly re-check](docs/assets/architecture.svg)
+
+*Charts are generated from the list itself — counts are parsed from the entries above, never hand-typed: `python scripts/make_visuals.py`.*
+
 ## Contents
 
 - [Toolkits & Libraries](#toolkits--libraries) (18)
