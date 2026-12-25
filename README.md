@@ -21,6 +21,7 @@ Maintained by [AtillAI](https://atillai.ir) (Tabriz, Iran). Our own projects are
 - [Speech — ASR & TTS](#speech--asr--tts) (13)
 - [OCR & Document AI](#ocr--document-ai) (16)
 - [Papers & Benchmarks](#papers--benchmarks) (9)
+- [Applications & Agents](#applications--agents) (1)
 - [Communities & Learning](#communities--learning) (10)
 - [By AtillAI (آتیلا)](#by-atillai-آتیلا) (13)
 - [Contributing](#contributing)
@@ -148,6 +149,10 @@ Maintained by [AtillAI](https://atillai.ir) (Tabriz, Iran). Our own projects are
 - [Neyshekar paper](https://arxiv.org/abs/2609.14542) - Neyshekar: an open Persian read-speech corpus for ASR.
 - [Persian QA review](https://doi.org/10.1007/s10462-025-11122-z) - A review on Persian question answering systems (2025).
 - [MELAC paper](https://aclanthology.org/2025.ijcnlp-long.105/) - Massive Evaluation of LLMs with Alignment of Culture in Persian.
+
+## Applications & Agents
+
+- [jemIRAN Agent (جمیران ایجنت)](https://github.com/alizlfghri-13771206/jemIRAN-Agent) - Open-source (MIT) coding agent for Windows with a Persian, right-to-left interface and Persian documentation; works with the user's own OpenAI-compatible or Anthropic API keys.
 
 ## Communities & Learning
 
